@@ -1,5 +1,23 @@
 # svelte
 
+## 5.60.2
+
+### Patch Changes
+
+- fix: preserve enclosing DOM boundaries when hydrating async components ([#18960](https://github.com/sveltejs/svelte/pull/18960))
+
+- fix: release pending async initialization when its branch is destroyed ([#19353](https://github.com/sveltejs/svelte/pull/19353))
+
+- fix: preserve negative zero during static expression evaluation ([#19202](https://github.com/sveltejs/svelte/pull/19202))
+
+- fix: avoid exponential self-invalidation walks through shared derived dependencies ([#19033](https://github.com/sveltejs/svelte/pull/19033))
+
+- fix: hydrate async components with CSS custom properties correctly ([#19356](https://github.com/sveltejs/svelte/pull/19356))
+
+- fix: preserve all code points in named character references ([#19200](https://github.com/sveltejs/svelte/pull/19200))
+
+- fix: preserve reactive context when nested async helpers suspend in development ([#19181](https://github.com/sveltejs/svelte/pull/19181))
+
 ## 5.60.1
 
 ### Patch Changes
